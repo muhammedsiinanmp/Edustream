@@ -1,5 +1,5 @@
 asgiref==3.11.0
-Django==6.0.9
+Django==6.0.11
 django-extensions==4.1
 gunicorn==26.2.0
 pillow==13.0.0
